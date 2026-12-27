@@ -103,8 +103,8 @@ poetry run pytest
 # Format your code
 poetry run black .
 
-# Generate rule docs (and append to readme, delete the exsting rules first though otherwise you'll still have the old docs!)
-poetry generate_docs >> README.md
+# Print the rule tables to replace the contents of the Rules section below
+poetry run python src/generate_ruleset_docs.py
 ```
 
 ### TODO
