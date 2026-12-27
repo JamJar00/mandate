@@ -9,7 +9,6 @@ packages = [{include = "mandate", from = "src"}]
 
 [tool.poetry.scripts]
 mandate = "mandate.mandate:cli"
-generate_docs = "generate_ruleset_docs:generate"
 
 [tool.poetry.dependencies]
 python = "^3.10"

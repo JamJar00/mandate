@@ -9,7 +9,7 @@ When adding a new check it must also be added to `src/mandate/check_providers/__
 
 ## Build and Test Commands
 - Run commands withing poetry, e.g. `poetry run pytest`
-- When new checks are added the output of `poetry run generate_docs` should be added to the `README.md` file to ensure documentation is up to date
+- When adding checks, run `poetry run python src/generate_ruleset_docs.py` and replace the tables in the Rules section of `README.md` with its output
 - Code can be formatted using `poetry run black --preview .`
 
 ## Code Style Guidelines
